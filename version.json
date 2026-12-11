@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "صفحة ثانية أنظف + التحديث من داخل التطبيق",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "تتحكم بالكرة: لف بالسحب، تكبير وتصغير بإصبعين، ضغطتين ترجعها",
   "apk": "LuxeDrive.apk"
 }
