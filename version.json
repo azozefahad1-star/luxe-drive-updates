@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "قراءات أكثر من السيارة، واللي ما تدعمه سيارتك يختفي",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "الصفحة الثالثة تنقسم بدون سؤال، ويتذكر طريقة شاشتك",
   "apk": "LuxeDrive.apk"
 }
