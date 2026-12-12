@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "notes": "العداد يختفي إذا ما فيه مصدر سرعة شغّال",
+  "versionCode": 19,
+  "versionName": "2.8",
+  "notes": "السطوع: تغميق بطبقة فوق الشاشة للشاشات اللي تتجاهل سطوع أندرويد",
   "apk": "LuxeDrive.apk"
 }
