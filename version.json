@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "notes": "إصلاح بناء نت الجوال",
+  "versionCode": 18,
+  "versionName": "2.7",
+  "notes": "العداد يختفي إذا ما فيه مصدر سرعة شغّال",
   "apk": "LuxeDrive.apk"
 }
