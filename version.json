@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "notes": "إصلاح: البرنامج كان يفتح على كار بلاي أول ما يشتغل",
+  "versionCode": 21,
+  "versionName": "2.10",
+  "notes": "توافق مع الشاشات القديمة: الصفحات تملأ الشاشة صح",
   "apk": "LuxeDrive.apk"
 }
