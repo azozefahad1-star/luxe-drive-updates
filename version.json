@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "2.30",
-  "notes": "يكتشف نوع الشاشة (Topway / FYT / Microntek / عامة) ويشغّل كود الراديو والبلوتوث المناسب",
+  "versionCode": 42,
+  "versionName": "2.31",
+  "notes": "إصلاح قفلة الصفحة الثالثة (الدالة كانت تنادي نفسها)",
   "apk": "LuxeDrive.apk"
 }
