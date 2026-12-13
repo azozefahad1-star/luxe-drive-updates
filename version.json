@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "2.20",
-  "notes": "شلنا سطر الحالة تحت الراديو والبلوتوث + سجل رسائل البلوتوث للفحص",
+  "versionCode": 32,
+  "versionName": "2.21",
+  "notes": "البلوتوث: اسم الأغنية من الشاشة وصورتها من iTunes",
   "apk": "LuxeDrive.apk"
 }
