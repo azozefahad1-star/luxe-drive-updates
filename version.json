@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "2.34",
-  "notes": "إذن رؤية تطبيقات النظام (للفحص)",
+  "versionCode": 46,
+  "versionName": "2.35",
+  "notes": "إخفاء بطاقة الراديو والبلوتوث من الإعدادات",
   "apk": "LuxeDrive.apk"
 }
