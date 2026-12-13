@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "2.28",
-  "notes": "فحص: سجل خاص بأسماء البلوتوث",
+  "versionCode": 40,
+  "versionName": "2.29",
+  "notes": "إصلاح: التقسيم كان يرجعك للكرة الأرضية + سجل الأعطال",
   "apk": "LuxeDrive.apk"
 }
