@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "2.25",
-  "notes": "حالة البلوتوث تتبع الجوال (تشغيل/إيقاف)",
+  "versionCode": 37,
+  "versionName": "2.26",
+  "notes": "البلوتوث: ما يعرض اسم المقطع السابق عند التغيير",
   "apk": "LuxeDrive.apk"
 }
