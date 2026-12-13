@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.17",
-  "notes": "الراديو من الإشعار + صفحة فحص الراديو والبلوتوث",
+  "versionCode": 29,
+  "versionName": "2.18",
+  "notes": "راديو شاشات Topway: تحكم مباشر بلوحة الراديو",
   "apk": "LuxeDrive.apk"
 }
