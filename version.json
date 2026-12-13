@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.12",
-  "notes": "ترتيب البرامج بالسحب",
+  "versionCode": 24,
+  "versionName": "2.13",
+  "notes": "الراديو مكان بيانات السيارة إذا القطعة مو متصلة",
   "apk": "LuxeDrive.apk"
 }
