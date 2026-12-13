@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.11",
-  "notes": "دعم قطعة OBD واي فاي",
+  "versionCode": 23,
+  "versionName": "2.12",
+  "notes": "ترتيب البرامج بالسحب",
   "apk": "LuxeDrive.apk"
 }
