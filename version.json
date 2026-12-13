@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.21",
-  "notes": "البلوتوث: اسم الأغنية من الشاشة وصورتها من iTunes",
+  "versionCode": 33,
+  "versionName": "2.22",
+  "notes": "اسم الأغنية يطلع على طول، الكرة توقف خارج صفحتها، والراديو يوقف البلوتوث",
   "apk": "LuxeDrive.apk"
 }
