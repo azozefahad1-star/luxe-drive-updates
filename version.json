@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "2.27",
-  "notes": "البلوتوث: نعرف تغيير الأغنية من طولها ونشيل الاسم القديم فورًا",
+  "versionCode": 39,
+  "versionName": "2.28",
+  "notes": "فحص: سجل خاص بأسماء البلوتوث",
   "apk": "LuxeDrive.apk"
 }
