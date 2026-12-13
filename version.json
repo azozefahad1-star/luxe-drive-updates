@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.24",
-  "notes": "إخفاء وإظهار صفحة كار بلاي وصفحة يوتيوب والخريطة من الإعدادات",
+  "versionCode": 36,
+  "versionName": "2.25",
+  "notes": "حالة البلوتوث تتبع الجوال (تشغيل/إيقاف)",
   "apk": "LuxeDrive.apk"
 }
