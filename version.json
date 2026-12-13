@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.16",
-  "notes": "تشغيل الراديو والبلوتوث من ورا بدون فتح التطبيق",
+  "versionCode": 28,
+  "versionName": "2.17",
+  "notes": "الراديو من الإشعار + صفحة فحص الراديو والبلوتوث",
   "apk": "LuxeDrive.apk"
 }
