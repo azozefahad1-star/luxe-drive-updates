@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "2.39",
-  "notes": "إضاءة الكورة حسب وقت الشمس: ذهبي بالشروق والغروب وأزرق بالليل",
+  "versionCode": 51,
+  "versionName": "2.40",
+  "notes": "اختبار الأسود في الإعدادات",
   "apk": "LuxeDrive.apk"
 }
