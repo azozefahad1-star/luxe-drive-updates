@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "2.41",
-  "notes": "تقرير الشاشة: الإضاءة الخلفية والإعدادات",
+  "versionCode": 53,
+  "versionName": "2.42",
+  "notes": "مظهر النهار: فاتح بالنهار وغامق بالليل تلقائي، وسطوع لكل واحد",
   "apk": "LuxeDrive.apk"
 }
