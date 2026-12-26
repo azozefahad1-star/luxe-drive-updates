@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "2.44",
-  "notes": "زر يفتح إضاءة الشاشة الأصلية",
+  "versionCode": 56,
+  "versionName": "2.45",
+  "notes": "إصلاح الشهب: السماء كانت تغطيها، وشيل زر إضاءة الشاشة الأصلية",
   "apk": "LuxeDrive.apk"
 }
